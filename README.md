@@ -1,7 +1,7 @@
 Project Title - HR Data Analysis
 
 The dataset consists of details of the employees in an organization and basic information about them such as their age, monthly income, attrition status, and job roles. 
-Afer performing Data Cleaning, Data Preprocessing, Data Transforma􀆟on, and Data Loading, the data was then analyzed using POWER BI visuals.
+Afer performing Data Cleaning, Data Preprocessing, Data Transformation, and Data Loading, the data was then analyzed using POWER BI visuals.
 
 RESULT
 
